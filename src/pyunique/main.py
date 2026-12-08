@@ -1,6 +1,7 @@
 """
 main entry point to the program
 """
+
 import os
 
 import pylogconf.core
